@@ -1,10 +1,10 @@
-# Anchored union fusion for airway segmentation
+# A-Fuse: Anchored Fusion for Airway Segmentation in Pediatric and Adult CT
 
 [![arXiv](https://img.shields.io/badge/arXiv-2610.40702-b31b1b.svg)](https://arxiv.org/abs/2610.40702) [![License: MIT](https://img.shields.io/badge/code-MIT-green.svg)](LICENSE) [![Weights: CC BY-NC 4.0](https://img.shields.io/badge/weights-CC%20BY--NC%204.0-lightgrey.svg)](LICENSE-WEIGHTS.md)
 
-Code for the ISBI 2027 submission "Anchored Fusion for Automated Airway Segmentation in Pediatric
-and Adult CT" by Huseyin Umut Isik, Ege Mert Balcik, Duygu Atasoy, Asutosh Sahu, Şeyda Ertekin and
-Sila Kurugol.
+Code for A-Fuse (also written AFuse), the method of the ISBI 2027 submission "Anchored Fusion for
+Automated Airway Segmentation in Pediatric and Adult CT" by Huseyin Umut Isik, Ege Mert Balcik,
+Duygu Atasoy, Asutosh Sahu, Şeyda Ertekin and Sila Kurugol.
 
 **Project page:** https://quin-med-harvard-edu.github.io/airway-seg/
 
